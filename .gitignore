@@ -1,0 +1,7 @@
+data/
+*.pt
+*.tmp
+*.zip
+tiny_lm/
+__pycache__/
+.ipynb_checkpoints/

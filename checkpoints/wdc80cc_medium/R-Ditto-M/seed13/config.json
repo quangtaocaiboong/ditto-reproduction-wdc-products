@@ -1,0 +1,25 @@
+{
+  "name": "R-Ditto-M",
+  "lm": "roberta-base",
+  "max_len": 256,
+  "batch_size": 64,
+  "micro_batch": 16,
+  "lr": 5e-05,
+  "warmup_ratio": 0.05,
+  "weight_decay": 0.0,
+  "epochs": 20,
+  "patience": null,
+  "da": "del",
+  "alpha_aug": 0.8,
+  "fp16": true,
+  "seed": 13,
+  "attrs": [
+    "title",
+    "brand",
+    "description",
+    "price",
+    "priceCurrency"
+  ],
+  "attr_dk": null,
+  "ckpt_every": 5
+}

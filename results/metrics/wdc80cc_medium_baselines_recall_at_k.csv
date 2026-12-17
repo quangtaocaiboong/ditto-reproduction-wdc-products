@@ -1,0 +1,7 @@
+model,split,recall@1,recall@5,recall@10,n_queries
+B3_char_cosine,test_0,0.347,0.766,0.93,1000
+B4_sbert_cosine,test_0,0.25,0.635,0.842,1000
+B3_char_cosine,test_50,0.446,0.851,0.949,1000
+B4_sbert_cosine,test_50,0.379,0.742,0.899,1000
+B3_char_cosine,test_100,0.388,0.801,0.935,1000
+B4_sbert_cosine,test_100,0.343,0.738,0.905,1000

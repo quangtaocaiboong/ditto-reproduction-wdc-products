@@ -1,0 +1,215 @@
+{
+  "config": "wdc80cc_medium",
+  "files": {
+    "train": {
+      "path": "/content/drive/MyDrive/acem/data/raw/wdc_products/extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "sha256": "b02249e1843957ebe7f25022a086a6614974eeb310f8428a1c79f957e98c8c22",
+      "rows": 6000
+    },
+    "valid": {
+      "path": "/content/drive/MyDrive/acem/data/raw/wdc_products/extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "sha256": "53fdbb169580bd4f02044fddeaffdac9dfe307ef5f9e37f84c814f00f373a1da",
+      "rows": 3500
+    },
+    "test_0": {
+      "path": "/content/drive/MyDrive/acem/data/raw/wdc_products/extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "sha256": "da61541a1a53f427af40b1c3f72009ddf12b3a194a424695cf825ae97d1894c7",
+      "rows": 4500
+    },
+    "test_50": {
+      "path": "/content/drive/MyDrive/acem/data/raw/wdc_products/extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "sha256": "54608e9400cccb7cd46f923996323d92f72f6b205eaee5a99b542c32b23c2f72",
+      "rows": 4500
+    },
+    "test_100": {
+      "path": "/content/drive/MyDrive/acem/data/raw/wdc_products/extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "sha256": "258f9b408e715410f07480bf4ad39788a10d5cee1512e322091de43dafae1297",
+      "rows": 4500
+    }
+  },
+  "deviations": [],
+  "counts": {
+    "train": {
+      "pairs": 6000.0,
+      "pos": 1500.0,
+      "neg": 4500.0,
+      "pos_rate": 0.25
+    },
+    "valid": {
+      "pairs": 3500.0,
+      "pos": 500.0,
+      "neg": 3000.0,
+      "pos_rate": 0.143
+    },
+    "test_0": {
+      "pairs": 4500.0,
+      "pos": 500.0,
+      "neg": 4000.0,
+      "pos_rate": 0.111
+    },
+    "test_50": {
+      "pairs": 4500.0,
+      "pos": 500.0,
+      "neg": 4000.0,
+      "pos_rate": 0.111
+    },
+    "test_100": {
+      "pairs": 4500.0,
+      "pos": 500.0,
+      "neg": 4000.0,
+      "pos_rate": 0.111
+    }
+  },
+  "leakage": [
+    {
+      "split": "valid",
+      "entities": 500,
+      "entity_overlap_with_train": 1.0,
+      "offers": 1000,
+      "offer_overlap_with_train": 0.0
+    },
+    {
+      "split": "test_0",
+      "entities": 500,
+      "entity_overlap_with_train": 1.0,
+      "offers": 1000,
+      "offer_overlap_with_train": 0.0
+    },
+    {
+      "split": "test_50",
+      "entities": 500,
+      "entity_overlap_with_train": 0.5,
+      "offers": 1000,
+      "offer_overlap_with_train": 0.159
+    },
+    {
+      "split": "test_100",
+      "entities": 500,
+      "entity_overlap_with_train": 0.0,
+      "offers": 1000,
+      "offer_overlap_with_train": 0.0
+    }
+  ],
+  "attribute_coverage": {
+    "test_0": {
+      "attr_brand": 0.861,
+      "attr_model": 0.674,
+      "attr_capacity": 0.246,
+      "attr_size": 0.164,
+      "attr_color": 0.243
+    },
+    "test_100": {
+      "attr_brand": 0.578,
+      "attr_model": 0.592,
+      "attr_capacity": 0.13,
+      "attr_size": 0.171,
+      "attr_color": 0.31
+    },
+    "test_50": {
+      "attr_brand": 0.71,
+      "attr_model": 0.626,
+      "attr_capacity": 0.184,
+      "attr_size": 0.15,
+      "attr_color": 0.267
+    },
+    "train": {
+      "attr_brand": 0.894,
+      "attr_model": 0.671,
+      "attr_capacity": 0.252,
+      "attr_size": 0.165,
+      "attr_color": 0.244
+    },
+    "valid": {
+      "attr_brand": 0.853,
+      "attr_model": 0.664,
+      "attr_capacity": 0.249,
+      "attr_size": 0.163,
+      "attr_color": 0.24
+    }
+  },
+  "pair_relations": [
+    {
+      "split": "train",
+      "neg_conflict_frac": 0.72,
+      "hard_neg(sim>0.5)_n": 958,
+      "hard_neg_conflict_frac": 0.4697,
+      "pos_conflict_frac": 0.0967,
+      "pos_conflict_brand": 0.0047,
+      "pos_conflict_model": 0.0813,
+      "pos_conflict_capacity": 0.0027,
+      "pos_conflict_size": 0.0087,
+      "pos_conflict_color": 0.0053
+    },
+    {
+      "split": "valid",
+      "neg_conflict_frac": 0.6773,
+      "hard_neg(sim>0.5)_n": 547,
+      "hard_neg_conflict_frac": 0.4241,
+      "pos_conflict_frac": 0.128,
+      "pos_conflict_brand": 0.012,
+      "pos_conflict_model": 0.094,
+      "pos_conflict_capacity": 0.014,
+      "pos_conflict_size": 0.014,
+      "pos_conflict_color": 0.004
+    },
+    {
+      "split": "test_0",
+      "neg_conflict_frac": 0.7008,
+      "hard_neg(sim>0.5)_n": 553,
+      "hard_neg_conflict_frac": 0.4665,
+      "pos_conflict_frac": 0.118,
+      "pos_conflict_brand": 0.008,
+      "pos_conflict_model": 0.088,
+      "pos_conflict_capacity": 0.012,
+      "pos_conflict_size": 0.01,
+      "pos_conflict_color": 0.004
+    },
+    {
+      "split": "test_50",
+      "neg_conflict_frac": 0.6188,
+      "hard_neg(sim>0.5)_n": 717,
+      "hard_neg_conflict_frac": 0.4561,
+      "pos_conflict_frac": 0.092,
+      "pos_conflict_brand": 0.004,
+      "pos_conflict_model": 0.064,
+      "pos_conflict_capacity": 0.006,
+      "pos_conflict_size": 0.008,
+      "pos_conflict_color": 0.012
+    },
+    {
+      "split": "test_100",
+      "neg_conflict_frac": 0.559,
+      "hard_neg(sim>0.5)_n": 865,
+      "hard_neg_conflict_frac": 0.5006,
+      "pos_conflict_frac": 0.08,
+      "pos_conflict_brand": 0.004,
+      "pos_conflict_model": 0.056,
+      "pos_conflict_capacity": 0.002,
+      "pos_conflict_size": 0.006,
+      "pos_conflict_color": 0.012
+    }
+  ],
+  "pool_stats": {
+    "n_anchors": 1500,
+    "mean_pool_size": 50.0,
+    "guarded_frac": 0.00024,
+    "conflict_frac_in_pool": 0.7586620788989358,
+    "anchors_with_A_candidate_frac": 0.9793333333333333,
+    "mean_A_candidates_per_anchor": 37.924,
+    "same_brand_frac_of_A": 0.33874767078015683,
+    "mean_sim_A": 0.15581531860320488,
+    "mean_sim_nonA": 0.23466746339685726
+  },
+  "gate_G1": {
+    "hard_neg_conflict_frac": 0.4697,
+    "pos_conflict_frac": 0.0967,
+    "test100_entity_overlap_ok": true,
+    "source_columns": [],
+    "decisions": [
+      "PROCEED: 47.0% of hard negatives have an attribute conflict (>=15%). Arm A as designed.",
+      "Extractor noise acceptable: 9.7% of true matches show a conflict (<=10%).",
+      "Source column present: NONE -> drop 'unseen sources' from Exp. 6."
+    ]
+  },
+  "smoke_test": false
+}

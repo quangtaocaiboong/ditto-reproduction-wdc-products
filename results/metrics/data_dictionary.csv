@@ -1,0 +1,460 @@
+file,column,attribute,dtype,missing_rate,mean_len_chars,n_unique,examples
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,id_left,id,int64,0.0,7.9,997,13469096 | 30539466
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,brand_left,brand,object,0.6653,7.4,112,Canon | Life Extension
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,title_left,title,object,0.0,54.5,997,"8ch, PoC, Hikvision DVR, up to 4MP TVI camera supported | Kingston DataTraveler® G4 16GB USB3.0 Flash Drive - DTIG4/16GB"
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,description_left,description,object,0.2418,517.7,743,"8ch DVR, up to 4MP cameras supported(TVI/AHD, 2MP max for CVI) Power over Coax ( | USB 3.0 in a colorful designKingston’s DataTraveler® Generation 4 (DTIG4) USB Fl"
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,price_left,price,object,0.0818,5.5,813,114.00 | 450.00
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.1118,3.0,46,GBP | PHP
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,28399 | 1915191
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,id_right,id,int64,0.0,7.9,993,45913161 | 2878262
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,brand_right,brand,object,0.6589,7.0,112,Jabra | LaCie
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,title_right,title,object,0.0,54.3,993,"DVR 8 canale, Turbo HD, 8MP, PoC, Hikvision DS-7208HUHI-K2-P | Daddario 12-53 Light 80/20 Bronze Acoustic Strings"
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,description_right,description,object,0.2522,457.0,739,"DVR 8 canale, Turbo HD, 8MP, PoC, Hikvision DS-7208HUHI-K2-PDS-7208HUHI-K2-P est | 80/20 Bronze, commonly referred to as brass, is the original acoustic string all"
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,price_right,price,object,0.076,5.5,810,948 | 4.99
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.1053,3.0,46,LEI | USD
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,1671509 | 3032983
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,13469096#45913161 | 30539466#2878262
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | False
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,id_left,id,int64,0.0,7.9,2761,812649 | 29572994
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,brand_left,brand,object,0.6521,7.1,174,Park Tool | RAM
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,title_left,title,object,0.0,53.2,2761,"3M - Gold Privacy Filter 12.5\""\"" 16: | Daddario 11-52 NYXL Medium Top Heavy Bottom Nickel Wound Electric Strings"
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,description_left,description,object,0.2653,499.2,1973,"3M Gold Privacy Filter 12.5\""\"" 16: (GF125W9B) - Type: Skærmbeskytter | D’Addario NYXL guitar strings will bend farther, sing louder, and stay in tune b"
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,price_left,price,object,0.0698,5.5,2017,493.94 | 12.99
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,priceCurrency_left,priceCurrency,object,0.0956,3.0,66,DKK | USD
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,3103937 | 1472842
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,id_right,id,int64,0.0,7.9,2759,66880690 | 8169954
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,brand_right,brand,object,0.644,7.0,174,D'Addario | Citizen
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,title_right,title,object,0.0,53.5,2759,"HD Portátil LaCie Rugged Thunderbolt USB-C 2TB | D'Addario - NYXL Nickel Wound, 11-52 Medium Top/Heavy Bottom"
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,description_right,description,object,0.262,502.3,1972,- NYXL Nickel Wound11-52 Medium Top/Heavy BottomNYXL1152 | Citizen Ladies Eco Drive Chandler Mother Of Pearl Two Colour Bracelet Watch EW25
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,price_right,price,object,0.0684,5.5,2017,2069.10 | 17.00
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,priceCurrency_right,priceCurrency,object,0.0957,3.0,66,BRL | CAD
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,114602 | 1472842
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,pair_id,pair_id,object,0.0,16.7,19015,812649#66880690 | 29572994#8169954
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,label,label,int64,0.0,1.0,2,0 | 1
+extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,False | False
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,id_left,id,int64,0.0,7.9,1485,20101674 | 16015583
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,brand_left,brand,object,0.6407,7.5,144,Canon | Corsair
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,title_left,title,object,0.0,53.2,1485,Canon EF 100mm F2.8 L IS USM Macro | TP-Link TL-SF1024 24x Port 10/100Mbps Network Switch | Discount Computer Needs
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,description_left,description,object,0.2638,489.8,1072," The EF 100mm f/2.8L Macro IS USM has a true macro magnification ratio of 1:1. | View and shop for TP-Link TL-SF1024 24x Port 10/100Mbps Network Switch, Network "
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,price_left,price,object,0.0655,5.5,1180,969.00 | 90.00
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,priceCurrency_left,priceCurrency,object,0.0915,3.0,50,GBP | AUD
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,852917 | 1421075
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,id_right,id,int64,0.0,7.9,1486,83965088 | 42999670
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,brand_right,brand,object,0.6445,7.5,147,Canon | Corsair
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,title_right,title,object,0.0,53.3,1486,Canon EF 28mm 2.8 IS USM | TP-Link TL-WR841N N300 Wireless N Router 2.4GHz (300Mbps) 4x100Mbps LAN 1x100Mbp
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,description_right,description,object,0.2592,486.1,1073,Canon EF 28mm 2.8 IS USM | TP-LINK TL-WR841N 300 Mbps WIRELESS ROUTER Highlights:300Mbps wireless speed ide
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,price_right,price,object,0.0667,5.5,1181,1999.00 | 46.41
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,priceCurrency_right,priceCurrency,object,0.0933,3.0,49,PLN | AUD
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,752156 | 328173
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,pair_id,pair_id,object,0.0,16.7,6000,20101674#83965088 | 16015583#42999670
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.5,2,True | True
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,id_left,id,int64,0.0,7.9,955,70706895 | 48518246
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,brand_left,brand,object,0.6368,7.6,118,Canon | ASUS
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,title_left,title,object,0.0,53.8,955,Western Digital Blue SSD 3D 2TB 2.5 (WDS200T2B0A) | Compatible Canon 120 Toner Cartridge
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,description_left,description,object,0.248,457.7,714,Get your printing right the first time and every time. This eco-friendly cartrid | PCI Express x1 Slot Says3Tmleik Grnt KartVarlemci reticisiAmdPCI Express x16 Slo
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,price_left,price,object,0.0728,5.4,794,39.99 | 2421.68
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,priceCurrency_left,priceCurrency,object,0.1024,3.0,40,USD | TRY
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,1455368 | 944768
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,id_right,id,int64,0.0,7.9,949,52586114 | 6707138
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,brand_right,brand,object,0.6164,7.3,117,TP-LINK | TP-Link
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,title_right,title,object,0.0,54.0,949,"Western Digital Blue PC 2.5\"" 250 GB Serial ATA III | MSI MPG Z490 GAMING EDGE WIFI Mainboard - Intel Z490 - Intel LGA1200 socket - DD"
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,description_right,description,object,0.2488,492.5,704,"250 GB, 2.5\"", SATA 6Gb/s, 540/500 MB/s | Mainboard, ATX, Intel LGA1200 Socket, Intel Z490, 2 x PCI-Express 3.0 x16, Dual "
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,price_right,price,object,0.0644,5.5,792,62.436001 | 198.24
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,priceCurrency_right,priceCurrency,object,0.0972,3.0,42,EUR | EUR
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,483248 | 782402
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,pair_id,pair_id,object,0.0,16.7,2500,70706895#52586114 | 48518246#6707138
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,True | False
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,id_left,id,int64,0.0,7.8,993,18499315 | 61964427
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,brand_left,brand,object,0.6511,6.9,119,Brother | Dlink
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,title_left,title,object,0.0,54.2,993,INK CANON PG-545 NERO PIXMA MG2450/ 2550 | Toner Brother original amarillo TN135Y
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,description_left,description,object,0.2676,534.0,715,"Cartucho Brother de tinta amarillo TN135YModelo: TN135YCapacidad:NormalColor: Am | HyperX FURY HX432C16FB3/16, 16 GB, 1 x 16 GB, DDR4,"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,price_left,price,object,0.0882,5.6,804,16.00 | 66.98
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,priceCurrency_left,priceCurrency,object,0.1184,3.0,48,EUR | EUR
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,328043 | 3052278
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,id_right,id,int64,0.0,7.8,996,81829637 | 79680554
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,brand_right,brand,object,0.6427,6.9,120,TP Link | Kingston
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,title_right,title,object,0.0,54.5,996,"Canon PG 40 / CL-41 Multi Pack - Ink tank - 1 x black, colour (cyan, magenta, ye | TP Link TLWR841N 300Mbps Wireless N Router"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,description_right,description,object,0.2544,552.9,717,"Canon PG 40 / CL-41 Multi Pack - Ink tank - 1 x black, colour (cyan, magenta, ye | For fast wireless Internet connection in your home you need look no further than"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,price_right,price,object,0.0849,5.6,806,36.27 | 16.99
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,priceCurrency_right,priceCurrency,object,0.1153,3.0,48,GBP | GBP
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,68383 | 328173
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,pair_id,pair_id,object,0.0,16.7,4500,18499315#81829637 | 61964427#79680554
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | True
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,id_left,id,int64,0.0,7.9,973,1868178 | 75297744
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,brand_left,brand,object,0.6491,7.0,119,Jabra | TP-Link
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,title_left,title,object,0.0,54.3,973,Jabra BIZ 2300 Duo USB Ms Lync Skype for Business | TP-Link EAP110 Auranet Access Point 300Mps
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,description_left,description,object,0.2714,560.9,702,"The TP-LINK's EAP110 business Access Point provides a flexible, easy-to-deploy,  | A cunningly refined timepiece from prestigious Swiss watch manufacturers TAG Heu"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,price_left,price,object,0.0883,5.6,789,"€ 104,30 | 28.29"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,priceCurrency_left,priceCurrency,object,0.118,3.0,48,EUR | EUR
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,1086172 | 2124537
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,id_right,id,int64,0.0,7.8,980,77590975 | 91662539
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,brand_right,brand,object,0.6451,6.9,119,Tag Heuer | HIKVISION
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,title_right,title,object,0.0,54.3,980,"Jabra Biz 2300 USB UC Duo Binaural Headset2399-823-109 | TP-LINK TL-WA901ND AccesPoint, 300 Mbps"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,description_right,description,object,0.2571,516.6,708,****CONTACT US FOR SPECIAL PRICING 0FFERS****Provide your contact center agents  | A high-precision quartz racing chronograph with an all-black dial and 200-meter 
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,price_right,price,object,0.0811,5.6,794,109.98 | 1129
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,priceCurrency_right,priceCurrency,object,0.112,3.0,48,USD | CZK
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,1086172 | 877442
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,pair_id,pair_id,object,0.0,16.7,3500,1868178#77590975 | 75297744#91662539
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,label,label,int64,0.0,1.0,2,1 | 0
+extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.4,2,False | True
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,id_left,id,int64,0.0,7.8,953,36643884 | 28033892
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,brand_left,brand,object,0.6308,7.0,119,Neff | Hikvision
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,title_left,title,object,0.0,55.4,953,Neff B47CR32N0B Built In Oven | RF 24-240mm f/4-6.3 IS USM Lens
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,description_left,description,object,0.2572,556.3,688,"Part Of Premium Collection 3With a generous 71 litre cavity, this single oven is | The RF24-240mm f/4-6.3 IS USM is the ultimate all in one travel lens for the Can"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,price_left,price,object,0.086,5.6,771,799.99 | 1679.00
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,priceCurrency_left,priceCurrency,object,0.1164,3.0,48,GBP | NZD
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,3998122 | 93137
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,id_right,id,int64,0.0,7.8,949,66707984 | 36671245
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,brand_right,brand,object,0.6448,6.7,117,Neff | EOS R
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,title_right,title,object,0.0,54.0,949,Neff B57CR22N0B Single Built In Electric Oven | RF 24-240mm f/4-6.3 IS USM
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,description_right,description,object,0.2656,529.6,685,"Slide And Hide Pyro Single Oven | Bundle Razer Viper Mouse, Optical, Ambidextrous, RGB, Razer Optical Switches, 16"
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,price_right,price,object,0.0792,5.7,770,829.99 | 79.99
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,priceCurrency_right,priceCurrency,object,0.1096,3.0,47,GBP | GBP
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,3690290 | 93137
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,pair_id,pair_id,object,0.0,16.7,2500,36643884#66707984 | 28033892#36671245
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,label,label,int64,0.0,1.0,2,0 | 1
+extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,True | False
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,id_left,id,int64,0.0,7.9,995,76354612 | 62628948
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,brand_left,brand,object,0.6753,6.9,138,Hamilton | Maxxis
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,title_left,title,object,0.0,52.7,995,"Original Brother LC1280XL-M Magenta Ink Cartridge | SPB103J1 - Seiko Sumo Green ""Hulk"""
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,description_left,description,object,0.252,496.4,731,Original Brother LC1280XL-M Magenta Ink Cartridge | Caliber Number: 6R35Movement Type: Automatic with manual winding capacityAccurac
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,price_left,price,object,0.1022,5.7,795,21.37 | 1300
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.118,3.0,49,GBP | AUD
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.6,500,149228 | 4060886
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,id_right,id,int64,0.0,7.8,995,64298396 | 65689575
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,brand_right,brand,object,0.6551,7.1,139,OKI | Audio-Technica
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,title_right,title,object,0.0,53.2,995,"Genuine OKI 44059105 Yellow Toner Cartridge (8,000 Pages) for OKI C810, C830 Pri | Canon 054 H Toner cartridge, Magenta"
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,description_right,description,object,0.2562,508.9,730,"OKIYellow Toner Cartridge (8,000 Pages) in More DetailOKI Yellow Toner Cartridge | Durable machined aluminum base with a steel barrel and piston. Oversized 3.5 inc"
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,price_right,price,object,0.0864,5.6,794,204.30 | 481.00
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.1,3.0,49,GBP | PLN
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.6,500,292583 | 1261968
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,76354612#64298396 | 62628948#65689575
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | True
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,id_left,id,int64,0.0,7.9,995,58900163 | 24178185
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,brand_left,brand,object,0.6624,7.4,139,TAG Heuer | Park Tool
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,title_left,title,object,0.0,53.0,995,Textil Tape - Black/white In | TAG Heuer Carrera WAR1112.BA0601
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,description_left,description,object,0.2518,459.8,731,Find Authentic TAG Heuer Carrera WAR1112.BA0601 with TAG Heuer Warranty at lowes | Glass Digitizer Face6.1 inch IPS LCD 828×1792 Display Front Panel FrameFront-Fac
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,price_left,price,object,0.094,5.6,773,4.79 | 1589
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.1131,3.0,45,GBP | USD
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.8,500,1449085 | 35475679
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,id_right,id,int64,0.0,7.9,994,55607411 | 7004422
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,brand_right,brand,object,0.6713,7.3,140,Brother | HP
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,title_right,title,object,0.0,52.3,994,TREPPIEDE MANFROTTO BEFREE ADVANCED GT IN CARBONIO ART.MKBFRTC4GT-BH | TAG Heuer Ladies White Mother Of Pearl Dial Carrera Watch
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,description_right,description,object,0.2593,494.4,729,TREPPIEDE MANFROTTO BEFREE ADVANCED GT IN CARBONIO ART.MKBFRTC4GT-BH Trovato a m | Showcasing the most beautiful blend of sport-inspired design and modern elegance
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,price_right,price,object,0.0916,5.5,773,1700 | 45.10
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.1107,3.0,45,GBP | AUD
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.8,500,29897 | 274666
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,58900163#55607411 | 24178185#7004422
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | True
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,id_left,id,int64,0.0,7.9,993,40764402 | 20397693
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,brand_left,brand,object,0.6424,7.5,120,SanDisk | Brother
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,title_left,title,object,0.0,55.2,993,Seagate LaCie 4TB 2.5' USB 3 to USB-C Diamond Cut External HDD. STHG4000400. 2 Y | SRAM HRD Level TLM/Ultimate Brake Pads
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,description_left,description,object,0.248,486.7,737,"Sleek Design. Lavish Space. Like an airy loft or vast landscape, LaCie Mobile Dr | DescriptionGenuine replacement pads for Sram brakes."
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,price_left,price,object,0.0551,5.5,825,219.00 | 34.95
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.0876,3.0,46,AUD | AUD
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,267024 | 188533
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,id_right,id,int64,0.0,7.9,997,75198999 | 63496012
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,brand_right,brand,object,0.6367,7.4,120,SRAM | Default Manufacturer
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,title_right,title,object,0.0,54.8,997,SRAM Sram PowerLink 9 sp | Victron MultiPlus Compact Inverter Charger 12V/2000VA/80A
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,description_right,description,object,0.2464,503.6,740,"Sram PowerLink 9 sp | The MultiPlus, as the name suggests, is a combined inverter and charger in one e"
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,price_right,price,object,0.0611,5.5,828,4.95 | 1089.00
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.0933,3.0,46,CAD | GBP
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,2178096 | 4739100
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,40764402#75198999 | 20397693#63496012
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,False | False
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,id_left,id,int64,0.0,7.9,2815,83507493 | 52762800
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,brand_left,brand,object,0.637,7.4,172,Cooler Master | TP-Link
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,title_left,title,object,0.0,53.9,2815,"TP-LINK TL-WN781ND 150Mbps Wireless N PCI Express Adapter | Card de Memorie MicroSDXC Kingston Canvas Select 80R, 64GB, Clasa 10 UHS-I, 80/1"
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,description_left,description,object,0.2659,564.6,2030,"MicroSDXC Kingston, 64GB, Canvas Select 80R, Clasa 10 UHS-I, 80/10 MB/s, adaptor | Cooler Master MasterCase H500 RGB Case – PC Case Gear – Australia’s Premier Onli"
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,price_left,price,object,0.0677,5.5,2000,4599 | 42.0168
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,priceCurrency_left,priceCurrency,object,0.0979,3.0,69,HUF | RON
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,cluster_id_left,cluster_id,int64,0.0,6.3,500,466493 | 53163
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,id_right,id,int64,0.0,7.9,2814,35669685 | 29733439
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,brand_right,brand,object,0.633,7.4,172,Cooler Master | TP-Link
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,title_right,title,object,0.0,53.9,2814,"TP-Link TL-WN725N Wireless N Nano USB Adapter 150Mbps | Kingston Canvas Select UHS-I, 64 GB"
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,description_right,description,object,0.259,543.8,2028,Miniature design: 0.73x0.59x0.28in.(18.6x15x7.1mm)Wireless N speed up to 150Mbps | Cooler Master MasterLiquid ML120R RGB Dual Chamber All In One Water Cooler with 
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,price_right,price,object,0.0698,5.5,2001,2.3E1 | 99.98
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,priceCurrency_right,priceCurrency,object,0.0981,3.0,69,EUR | GBP
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,97189 | 53163
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,pair_id,pair_id,object,0.0,16.7,19607,83507493#35669685 | 52762800#29733439
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,label,label,int64,0.0,1.0,2,0 | 1
+extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,True | False
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,id_left,id,int64,0.0,7.8,1488,75486692 | 70324505
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,brand_left,brand,object,0.6265,8.0,149,Intel | Kingston Digital
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,title_left,title,object,0.0,54.9,1488,BX80684I78700K Intel Core i7-8700K 6-Core 3.70GHz 12MB L3 Cache Socket 1151 Proc | Ubiquiti UniFi Video Camera G3 3-pack
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,description_left,description,object,0.2485,562.6,1103,BX80684I78700K Intel Core i7-8700K 6-Core 3.70GHz 12MB L3 Cache Socket 1151 Proc | BackUbiquiti Networks UVC-G3-BULLET3-packUbiquiti UniFi Video Camera G3 1080p 80
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,price_left,price,object,0.063,5.5,1160,445 | 450
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,priceCurrency_left,priceCurrency,object,0.0882,3.0,60,USD | USD
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,1808651 | 64482
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,id_right,id,int64,0.0,7.9,1487,88343994 | 84429009
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,brand_right,brand,object,0.6365,7.9,149,SanDisk | ASUS
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,title_right,title,object,0.0,55.2,1487,"Intel Core I7-8700K 3,7 GHZ LGA 1151 COFFEE LAKE BOXED | UBIQUITI - UVC G3 Bullet Camera, 3-pack"
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,description_right,description,object,0.2402,540.8,1102,"UBIQUITI UVC G3 Bullet Camera, 3-pack (UVC-G3-BULLET-3) - Type: Kamera | Cisco Catalyst 2960 48 Port Switch"
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,price_right,price,object,0.0668,5.5,1157,539 | 4715.00
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,priceCurrency_right,priceCurrency,object,0.0945,3.0,60,EUR | NOK
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,1808651 | 64482
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,pair_id,pair_id,object,0.0,16.7,6000,75486692#88343994 | 70324505#84429009
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,label,label,int64,0.0,1.0,2,1 | 1
+extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.5,2,False | False
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,id_left,id,int64,0.0,7.9,952,17172533 | 36155438
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,brand_left,brand,object,0.624,7.8,123,SHIMANO | Logitech
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,title_left,title,object,0.0,55.5,952,Deore XT RD-M786-SGS - Shadow - rear derailleur | Logitech BRIO 4K Stream Edition Webcam with FREE XSplit Software
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,description_left,description,object,0.2468,576.6,712,"· compatible with 10-speed, long cage· Dyna-Sys technology· Shimano Shadow RD+ - | Logitech BRIO STREAM 4K Webcam [emailprotected] 60fps, USB3.0, 13Megapixel 4096x"
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,price_left,price,object,0.06,5.5,775,644.68 | 208.99
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,priceCurrency_left,priceCurrency,object,0.092,3.0,53,SEK | GBP
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,cluster_id_left,cluster_id,int64,0.0,6.5,500,2738637 | 222731
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,id_right,id,int64,0.0,7.9,954,92002110 | 61038822
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,brand_right,brand,object,0.6288,8.0,120,Cooler Master | SRAM
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,title_right,title,object,0.0,56.2,954,Switch Netgear - ProSafe Switch PLUS 8porte Gigabit | Traveler's Notebook Passport size - Starter kit BLUE
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,description_right,description,object,0.2496,556.3,711,"ProSafe Switch Plus Giga a 8 porte 10/100/1000Mbps -Management semplificato tram | Traveler's Notebook, passport size, BLUE. The Midori (now Traveler's Company), T"
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,price_right,price,object,0.0644,5.6,779,5.0760000000000005E1 | 37.11
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,priceCurrency_right,priceCurrency,object,0.0968,3.0,52,EUR | EUR
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,123292 | 4695729
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,pair_id,pair_id,object,0.0,16.7,2500,17172533#92002110 | 36155438#61038822
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,False | True
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,id_left,id,int64,0.0,7.8,999,15228268 | 62156844
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,brand_left,brand,object,0.6482,7.8,115,Epson | Western Digital
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,title_left,title,object,0.0,55.6,999,Genuine Epson C13T79034010 Magenta High Capacity Ink Cartridge (T7903MHOEM) | WD Blue 250GB PC SSD - SATA 6 Gb/s 2.5 Inch Solid State Drive -WDS250G1B0A
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,description_left,description,object,0.2287,467.3,750,"With superior performance and a leader in reliability, the WD Blue SSD offers di | Midori grid white paper great for capturing scale drawings or simply as a guide."
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,price_left,price,object,0.0807,5.6,814,34.99 | 84.99
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,priceCurrency_left,priceCurrency,object,0.1213,3.0,47,GBP | USD
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,2618454 | 483248
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,id_right,id,int64,0.0,7.9,995,24927054 | 11912295
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,brand_right,brand,object,0.6351,7.8,115,Epson | Western Digital
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,title_right,title,object,0.0,55.8,995,"Epson S050189 Cyan, High Capacity Toner Cartridge | Western Digital Blue 3D internal solid state drive M.2 250 GB"
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,description_right,description,object,0.2327,467.0,746,"High Capacity Cyan Toner Cartridge for Epson Aculaser C1100, CX11N, CX11NF Print | 250 GB, SATA 6Gb/s, M.2 2280, SSD"
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,price_right,price,object,0.0764,5.6,812,107.51 | 40.79
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,priceCurrency_right,priceCurrency,object,0.1124,3.0,47,USD | EUR
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,118390 | 3065693
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,pair_id,pair_id,object,0.0,16.7,4500,15228268#24927054 | 62156844#11912295
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | True
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,id_left,id,int64,0.0,7.8,978,29732271 | 78438382
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,brand_left,brand,object,0.6469,7.8,114,HIKVISION | Asus
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,title_left,title,object,0.0,56.1,978,"Cooler Master Hyper H411R CPU Cooler with 92mm White LED PWM Fan, 4 Heat Pipes / | Traveler's Refills: Sketch Paper"
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,description_left,description,object,0.2237,486.4,736,"Cooler Master Hyper H411R CPU Cooler with 92mm White LED PWM Fan, 4 Heat Pipes / | 48 perforatedpages, saddle stitchedShop the whole Traveler's Notebook collection"
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,price_left,price,object,0.072,5.6,801,45 | 7.5E0
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,priceCurrency_left,priceCurrency,object,0.1049,3.0,47,NZD | USD
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,541517 | 4249975
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,id_right,id,int64,0.0,7.9,980,36550106 | 45531099
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,brand_right,brand,object,0.6311,7.8,114,tp-link | HIKVISION
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,title_right,title,object,0.0,55.6,980,Epson C13T755140 XL Black Ink Cartridge 5k Yield | Razer Viper - Lightweight Esports Gaming Mouse
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,description_right,description,object,0.238,456.3,738,Epson C13T755140 XL Black Ink Cartridge 5k Yield | ABSOLUTE CONTROLControl the outcome of any battle with a gaming mouse that combi
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,price_right,price,object,0.082,5.5,796,67.96 | 181.99
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,priceCurrency_right,priceCurrency,object,0.1191,3.0,47,GBP | NZD
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,3543965 | 1960824
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,pair_id,pair_id,object,0.0,16.7,3500,29732271#36550106 | 78438382#45531099
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.4,2,False | True
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,id_left,id,int64,0.0,7.8,950,33722688 | 52988990
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,brand_left,brand,object,0.6488,8.0,112,Ram Mounts | Sony
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,title_left,title,object,0.0,56.4,950,RAM B-224-1 Suction Base and Ball | Canon PFI-107C Cyan Ink
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,description_left,description,object,0.226,487.8,720,Buy RAM B-224-1 Suction Base and Ball - with FAST UK shipping The RAM-B-224-1 tw | Canon PFI-107C Cyan InkCyan Ink Tank 130ml
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,price_left,price,object,0.0736,5.5,783,19.20 | 74.00
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,priceCurrency_left,priceCurrency,object,0.1136,3.0,46,GBP | USD
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,3553607 | 1292504
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,id_right,id,int64,0.0,7.9,960,83958613 | 7068563
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,brand_right,brand,object,0.6472,7.8,113,CANON | Sony
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,title_right,title,object,0.0,56.1,960,Kingston Gaming Memory 16 Gb 3200 Mhz Ddr4 Nonecc Dimm Cl16 Limited Lifetime War | CANON PFI-107 ink cartridge cyan
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,description_right,description,object,0.2316,487.0,720,"KINGSTON GAMING MEMORY 16GB 3200MHZ DDR4 NONECC DIMM CL16 LIMITED LIFETIME WARRA | 6706B001AA, CANON PFI-107 ink cartridge cyanCANON PFI-107 ink cartridge cyan Ori"
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,price_right,price,object,0.0868,5.6,785,2.229E3 | 418.40
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,priceCurrency_right,priceCurrency,object,0.1196,3.0,47,ZAR | DKK
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,133673 | 1292504
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,pair_id,pair_id,object,0.0,16.7,2500,33722688#83958613 | 52988990#7068563
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,label,label,int64,0.0,1.0,2,0 | 1
+extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,False | False
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,id_left,id,int64,0.0,7.8,995,51298110 | 640655
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,brand_left,brand,object,0.636,7.6,123,DJI Consumer | Razer
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,title_left,title,object,0.0,55.5,995,Epson T591800 Matte Black 700ml Ink Cartridge for Stylus Pro 11880 | Ubiquiti Camera UniFi Video G3-FLEX Camera 3 Pack
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,description_left,description,object,0.2307,570.2,739,Ubiquiti Camera UniFi Video G3-FLEX Camera 3 Pack | The RAM fork stem mount is one of the cleanest ways to mount small electronics o
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,price_left,price,object,0.0807,5.5,792,424.00 | 361.10
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.1018,3.0,48,CAD | AUD
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.6,500,86776 | 266703
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,id_right,id,int64,0.0,7.8,994,20402805 | 83455425
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,brand_right,brand,object,0.6378,7.8,122,UBIQUITI | Tissot
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,title_right,title,object,0.0,55.2,994,Epson 774 (140 ml) Black Pigment Ink Bottle for EcoTank ET-4550 | Ubiquiti UVC-G3-FLEX UniFi Video Flex Manually Adjustable 1080p PoE Indoor/Outdo
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,description_right,description,object,0.2433,599.3,741,"For perfect results everytime, Epson genuine ink gives a durable and vibrant out | Ubiquiti UVC-G3-FLEX-3 UniFi Video Flex PTZ 1080p PoE Indoor/Outdoor IP Camera ("
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,price_right,price,object,0.0756,5.5,790,1.121E1 | 195.91
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.0933,3.0,48,GBP | GBP
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.6,500,2719475 | 266703
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,51298110#20402805 | 640655#83455425
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 1
+extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | False
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,id_left,id,int64,0.0,7.8,993,13621719 | 82614828
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,brand_left,brand,object,0.6744,7.5,145,Sony | Sunrace
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,title_left,title,object,0.0,52.2,993,JABRA - EVOLVE 40 MS Stereo USB Headband Noise cancelling USB connector with mut | Autel Robotics - EVO 2 - Battery Charging Hub
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,description_left,description,object,0.238,618.2,744,"JABRA EVOLVE 40 MS Stereo USB Headband Noise cancelling USB connector with mute- | EVO 2Charging HubWith theEVO 2 Battery Charging HubfromAutel Robotics, you can c"
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,price_left,price,object,0.0713,5.6,779,84.80 | 8.9E1
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.0911,3.0,43,EUR | USD
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.8,500,165644 | 11082929
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,id_right,id,int64,0.0,7.8,996,90358126 | 18762312
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,brand_right,brand,object,0.6944,7.6,143,Seiko | Logitech
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,title_right,title,object,0.0,52.1,996,Seiko Mens Prospex Automatic Monster Save The Ocean Stainless Steel Bracelet Wat | Autel Robotics - EVO 2 8k Gimbal Camera
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,description_right,description,object,0.2367,595.9,746,PROSPEX SS BW BLU DL D\\/DT | 8k Camera and Gimbal replacement for Autel Robotics EVO 2 Series
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,price_right,price,object,0.0831,5.7,784,428.00 | 5.79E2
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.1022,3.0,44,GBP | USD
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.8,500,3252568 | 1878600
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,13621719#90358126 | 82614828#18762312
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | True
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,id_left,id,int64,0.0,7.9,996,75937316 | 81858107
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,brand_left,brand,object,0.6442,7.6,124,Hikvision | Shimano
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,title_left,title,object,0.0,56.1,996,Cruzer Force USB flash drive 16 GB USB Type-A 2.0 Chrome | Brother HL-L6200DW laser printer 1200 x 1200 DPI A4 Wi-Fi
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,description_left,description,object,0.2713,504.7,715,Product colour: ChromeForm factor: CapHousing material: MetalSecurity algorithms | Features Aluminum alloy material with surface spray treatment Design of cable en
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,price_left,price,object,0.0676,5.5,810,57.00 | 0.00
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.0862,3.0,50,DKK | NZD
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,199603 | 5712817
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,id_right,id,int64,0.0,7.9,994,38128607 | 44726488
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,brand_right,brand,object,0.6471,7.5,124,Sandisk | Brother
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,title_right,title,object,0.0,55.8,994,Sandisk USB Flash 64GB Cruzer Glide 2.0/3.0 | Brother HL-L6300DW Business Laser Printer for Mid-Size Workgroups w/Higher Print
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,description_right,description,object,0.2687,518.1,715,"Business durable design with fast, high-quality printing at up to 48 ppm.High-Yi | In the Box"
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,price_right,price,object,0.0662,5.5,813,28.90 | 349.98
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.0878,3.0,50,EUR | USD
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,763994 | 408446
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,pair_id,pair_id,object,0.0,16.8,4500,75937316#38128607 | 81858107#44726488
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | True
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,id_left,id,int64,0.0,7.9,2838,533407 | 22587878
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,brand_left,brand,object,0.6454,7.3,174,Western Digital | AMD
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,title_left,title,object,0.0,53.1,2838,WD Blue SN550 1TB M.2 SSD | TP-Link AC600 Nano Wireless USB Adapter
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,description_left,description,object,0.2522,544.8,2081,"(Solid, 1TB, Blue, Drive), M.2, SN550, SSD, State, WD, Western Digital | High Speed WiFi, Dual Band Wireless, Nano design, 433Mbps on 5GHz, 200Mbps on 2."
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,price_left,price,object,0.0718,5.6,2023,119 | 12.48
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,priceCurrency_left,priceCurrency,object,0.1072,3.0,68,EUR | GBP
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,cluster_id_left,cluster_id,int64,0.0,6.3,500,156996 | 373003
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,id_right,id,int64,0.0,7.9,2840,29958503 | 98430609
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,brand_right,brand,object,0.6447,7.4,174,AMD | Corsair
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,title_right,title,object,0.0,53.2,2840,WD SSD 1TB BLUE SATA3 WDS100T2B0A | ADATT. WIFI TP-LINK AC600 NANO WRLS USB
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,description_right,description,object,0.2461,560.0,2081,"SSD WD, 1TB, Blue, SATA3, 6 Gb/s, 3D NAND, 7mm, 2.5\"", Solid State Drive | AMD RYZEN 5 2600X 6-Core 3.6 GHz (4.2 GHz Max Boost) Socket AM4 95W YD260XBCAFBO"
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,price_right,price,object,0.0699,5.6,2024,545.4008 | 24
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,priceCurrency_right,priceCurrency,object,0.1043,3.0,68,RON | EUR
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,cluster_id_right,cluster_id,int64,0.0,6.3,500,549556 | 373003
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,pair_id,pair_id,object,0.0,16.7,19835,533407#29958503 | 22587878#98430609
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,label,label,int64,0.0,1.0,2,0 | 1
+extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,True | False
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,id_left,id,int64,0.0,7.9,1482,14654897 | 29167528
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,brand_left,brand,object,0.6552,7.7,143,Jabra | Shimano
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,title_left,title,object,0.0,53.8,1482,HDD 35 4TB Seagate IronWolf Pro NAS ST4000NE001 | Canon PFI107C Cyan Laser Toner Cartridge Remanufactured
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,description_left,description,object,0.2387,507.7,1108,Crazy Inkjets is a leading supplier of high quality printing supplies for your C | Bedrade USB headset met Noise cancelling
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,price_left,price,object,0.0698,5.6,1155,154.10 | 59.95
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,priceCurrency_left,priceCurrency,object,0.1,3.0,58,USD | EUR
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,1102119 | 1292504
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,id_right,id,int64,0.0,7.9,1489,30007794 | 45313699
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,brand_right,brand,object,0.6522,7.8,144,Maxxis | WESTERN DIGITAL
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,title_right,title,object,0.0,54.1,1489,Canon Ink Jet Cartridge PGI-72 PBK/GY/PM/PC/CO Multipack 40433 | 0884B001 | Canon PFI-101 | Original Canon Ink Cartridge - Cyan
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,description_right,description,object,0.2398,514.6,1113,Canon PFI-101C. Type: Original Printing colors: Cyan Compatibility: IPF/5000/600 | 7% GST excluded.Accessories sold separately.No Ex-stock. On Backorder.
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,price_right,price,object,0.0702,5.6,1162,55.99 | 66.76
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,priceCurrency_right,priceCurrency,object,0.0978,3.0,58,SGD | USD
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,1769614 | 1059522
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,pair_id,pair_id,object,0.0,16.7,6000,14654897#30007794 | 29167528#45313699
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.5,2,False | True
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,id_left,id,int64,0.0,7.9,947,14654897 | 31531912
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,brand_left,brand,object,0.6428,7.6,116,Brother | KINGSTON
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,title_left,title,object,0.0,54.7,947,HDD 35 4TB Seagate IronWolf Pro NAS ST4000NE001 | Buy Quality Replica Omega Seamaster Planet Ocean 600M Steel Chronometer Chronogr
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,description_left,description,object,0.2388,511.4,713,Quality AAA Replica Omega Seamaster Planet Ocean 600M Steel Chronometer Chronogr | BackDetailsStylish Full HD (1080p) mini turret camera with infrared LEDs and ver
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,price_left,price,object,0.07,5.6,787,154.10 | $‎234.95
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,priceCurrency_left,priceCurrency,object,0.0924,3.0,53,USD | USD
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,1102119 | 27649829
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,id_right,id,int64,0.0,7.9,940,36425270 | 60397145
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,brand_right,brand,object,0.6292,7.4,117,SWISS MILITARY HANOWA | WD
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,title_right,title,object,0.0,54.8,940,"HD 3,5 4TB 7200RPM IRONWOLF PRO 128 MB SATA3 SEAGATE | GIGABYTE Radeon RX 5500 XT OC - 4GB GDDR6 RAM - Grafikkort"
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,description_right,description,object,0.2544,485.3,699,"Grafikkort, AMD Radeon RX 5500 XT Overclocked (Core clock 1647 MHz / Boost clock | AAA Replica Omega Seamaster Planet Ocean 600M Chronograph Stainless Steel Blue W"
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,price_right,price,object,0.0744,5.5,781,153.99 | 2322.00
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,priceCurrency_right,priceCurrency,object,0.0952,3.0,56,EUR | NOK
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,1102119 | 1857431
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,pair_id,pair_id,object,0.0,16.7,2500,14654897#36425270 | 31531912#60397145
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,label,label,int64,0.0,1.0,2,1 | 0
+extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,False | False
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,id_left,id,int64,0.0,7.8,993,36911227 | 9216392
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,brand_left,brand,object,0.6442,7.6,119,Shimano | Audio Technica
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,title_left,title,object,0.0,53.9,993,Corsair Carbide 275R Tempered Glass Blanca | XT M8000 11-Speed Cassette 11-40T
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,description_left,description,object,0.2416,452.1,755,##Shimano XT M8000 11-Speed Cassette 11-40TFor consisent shifting performance ou | 0000005990| Sony E 30mm F3.5 Macro Lens
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,price_left,price,object,0.0642,5.6,829,89.9 | 79
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,priceCurrency_left,priceCurrency,object,0.0913,3.0,48,EUR | GBP
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,717069 | 328225
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,id_right,id,int64,0.0,7.8,996,95352771 | 12748766
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,brand_right,brand,object,0.6498,7.8,119,Logitech | Western Digital
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,title_right,title,object,0.0,54.2,996,Logitech C310 Webcam - 1 Megapixel - USB 2.0 | Catalyst 2960 Plus-48TC-L
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,description_right,description,object,0.2247,436.3,756,5 Megapixel Interpolated - 1280 x 720 Video - CMOS Sensor - Widescreen - Microph | The Cisco® Catalyst® 2960-Plus Series Switches are fixed-configuration Fast Ethe
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,price_right,price,object,0.0658,5.6,833,45.49 | 17982.22
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,priceCurrency_right,priceCurrency,object,0.0933,3.0,47,GBP | HKD
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,301204 | 3739198
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,pair_id,pair_id,object,0.0,16.7,4500,36911227#95352771 | 9216392#12748766
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,False | True
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,id_left,id,int64,0.0,7.8,984,77008101 | 29521578
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,brand_left,brand,object,0.6463,7.8,119,SHIMANO | Jabra
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,title_left,title,object,0.0,53.6,984,"SHIMANO SHIMANO Chaine CN-HG701 11V Ultegra deore (Route/MTB/E-Bike) | APC SMART-UPS EXTERNAL BATTERY (RT SERIES), 192V (FOR SURT15KRMXLI & SURT20KRMXL"
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,description_left,description,object,0.2306,424.7,750,"Extended-run battery systems provide flexible runtime to critical Smart-UPS appl | The Cruzer Glide USB flash drive offers an easy and secure way to share, move, a"
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,price_left,price,object,0.0723,5.6,823,58.99 | 4206.7
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,priceCurrency_left,priceCurrency,object,0.0971,3.0,48,CAD | AUD
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,483370 | 1075774
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,id_right,id,int64,0.0,7.9,986,45583875 | 33983965
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,brand_right,brand,object,0.6534,7.7,119,Western Digital | Samsung
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,title_right,title,object,0.0,54.9,986,APC - Schneider APC x REPLACEMENT BATTERY CARTRIDGE 117 | GENUINE Dymo 12mm x 7m Black on Red Label Tape Roll SD45017
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,description_right,description,object,0.2337,450.1,751,Part Number :APCRBC117 | GENUINE Dymo 12mm x 7m Black on Red Label Tape Roll SD45017
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,price_right,price,object,0.0606,5.6,827,513.00 | 20.37
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,priceCurrency_right,priceCurrency,object,0.0903,3.0,48,AUD | AUD
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,849634 | 48435
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,pair_id,pair_id,object,0.0,16.7,3500,77008101#45583875 | 29521578#33983965
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.4,2,True | False
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,id_left,id,int64,0.0,7.9,957,82659340 | 77373298
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,brand_left,brand,object,0.6272,7.6,118,Maxxis | Gigabyte
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,title_left,title,object,0.0,54.3,957,"Garmin Black fenix 5S Sapphire Watch with Black Band | Maxxis Maxxis, High Roller II, Tire, 27.5''x2.50, Folding, Tubeless Ready, 3C Ma"
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,description_left,description,object,0.2344,438.5,733,"Get More From Your Workout with Less on Your WristPremium smaller-sized (42 mm)  | 2x4GB 1600MHz (PC3-12800) DDR3 CL10, Sort"
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,price_left,price,object,0.0568,5.6,806,949.0 | 102.00
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,priceCurrency_left,priceCurrency,object,0.0864,3.0,48,AUD | CAD
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,cluster_id_left,cluster_id,int64,0.0,6.4,500,1406172 | 729259
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,id_right,id,int64,0.0,7.8,961,15847024 | 53025257
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,brand_right,brand,object,0.6564,7.9,118,Xerox | Corsair
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,title_right,title,object,0.0,54.8,961,Western Digital Blue SN550 1TB NVMe PCIe Gen3.0x 4 M.2 SSD | Ubiquiti UVC-G3-Bullet UniFi IP Bullet Camera
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,description_right,description,object,0.2292,425.4,732,The new SSD value leader doesn't skimp on performance. Here's our full review of | AMD Ryzen™ 5 2400G with Radeon™ RX Vega 11 GraphicsOVERVIEWSimply the Best Gamin
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,price_right,price,object,0.0692,5.6,805,"$‎197.95 | 73,58 €"
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,priceCurrency_right,priceCurrency,object,0.096,3.0,47,USD | EUR
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,cluster_id_right,cluster_id,int64,0.0,6.4,500,156996 | 591042
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,pair_id,pair_id,object,0.0,16.7,2500,82659340#15847024 | 77373298#53025257
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.6,2,False | False
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,id_left,id,int64,0.0,7.8,997,61830419 | 9932421
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,brand_left,brand,object,0.6842,7.3,131,Fenix | RAM
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,title_left,title,object,0.0,52.1,997,MultiPlus C 12/2000/80-30 | Fenix 21700 5000 mAh Li-ion Protected Battery
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,description_left,description,object,0.2342,592.8,752,CMP122200000 | A high quality G-type standard zoom lens.
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,price_left,price,object,0.0653,5.5,791,1720.26 | 25.95
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.0918,3.0,50,AUD | GBP
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.6,500,4739100 | 1591273
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,id_right,id,int64,0.0,7.9,990,18905357 | 26952087
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,brand_right,brand,object,0.6969,7.2,130,Epson | HIKVISION
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,title_right,title,object,0.0,52.3,990,DDR4 16GB 3200 Kingston Fury Black | Trijicon SRO Red Dot Sight
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,description_right,description,object,0.2342,603.9,746,"HyperX FURY HX432C16FB3/16, 16 GB, 1 x 16 GB, DDR4, | Trijicon SRO 2.5 MOA adjustable LED red dot sight."
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,price_right,price,object,0.0636,5.5,784,66.98 | 749.99
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.09,3.0,50,USD | HRK
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.6,500,133673 | 1638898
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,61830419#18905357 | 9932421#26952087
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | False
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,id_left,id,int64,0.0,7.8,991,23442471 | 57698050
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,brand_left,brand,object,0.678,8.2,141,Everpure | Dier
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,title_left,title,object,0.0,52.9,991,Everpure ESO7 Everplus Water Filter Cartridge | Replica watch Copy Rolex Datejust 31 Oystersteel 18 ct white gold M178274-0043
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,description_left,description,object,0.2376,609.5,735,"The ESO7 has a 2,300 litre* capacity based on influent water hardness of 150 ppm | Buy a High quality fake Copy Rolex Datejust 31 Oystersteel 18 ct white gold M178"
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,price_left,price,object,0.0567,5.5,765,1.3132E2 | 122.4
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,priceCurrency_left,priceCurrency,object,0.0751,3.0,45,GBP | USD
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,cluster_id_left,cluster_id,int64,0.0,6.8,500,19300509 | 42668736
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,id_right,id,int64,0.0,7.9,995,4395083 | 86039608
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,brand_right,brand,object,0.6776,7.9,143,Ernie Ball | Epson
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,title_right,title,object,0.0,53.3,995,DJI Mavic 2 Enterprise Dual | Copy Rolex Datejust 31 Oystersteel 18 ct yellow gold M278243-0013 Champagne-colo
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,description_right,description,object,0.2429,632.7,737,"Mavic 2 Enterprise Dual - 4 Rotoren - 12 MP - 3840 x 2160 Pixel - 0,899 kg - 385 | Buy Copy Rolex Datejust 31 Oystersteel 18 ct yellow gold M278243-0013 Champagne-"
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,price_right,price,object,0.0616,5.6,764,999999 | 135
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,priceCurrency_right,priceCurrency,object,0.0804,3.0,45,EUR | USD
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,cluster_id_right,cluster_id,int64,0.0,6.8,500,2105637 | 10390905
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,pair_id,pair_id,object,0.0,16.7,4500,23442471#4395083 | 57698050#86039608
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,label,label,int64,0.0,1.0,2,0 | 0
+extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz,is_hard_negative,is_hard_negative,bool,0.0,4.3,2,True | True

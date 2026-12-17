@@ -1,0 +1,2036 @@
+{
+  "landing_url": "https://webdatacommons.org/largescaleproductcorpus/wdc-products/",
+  "link_discovery": {
+    "ok": true,
+    "n_data_links": 14,
+    "links": [
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/20multi.zip",
+        "size_mb": 2.37
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/20pair.zip",
+        "size_mb": 20.5
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/50multi.zip",
+        "size_mb": 2.52
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/50pair.zip",
+        "size_mb": 22.11
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/80multi.zip",
+        "size_mb": 2.45
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/80pair.zip",
+        "size_mb": 21.99
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/categorization/WDC_Corpus_LargeScaleExperiment_MajorityVoting.json.gz",
+        "size_mb": 136.85
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/sample_categorisation.json",
+        "size_mb": 0.0
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/sample_corpus.json",
+        "size_mb": 0.04
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/sample_multi.json",
+        "size_mb": 0.03
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/sample_pairwise.json",
+        "size_mb": 0.06
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/val_multi.zip",
+        "size_mb": 3.96
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/val_pair.zip",
+        "size_mb": 26.34
+      },
+      {
+        "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/wdcproducts_corpus_with_url.json.gz",
+        "size_mb": 5114.01
+      }
+    ],
+    "terms_snippets": [
+      "html\" }], \"citation\": [ ] } var TGSort = window."
+    ]
+  },
+  "downloads": [
+    {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/20pair.zip",
+      "file": "20pair.zip",
+      "mb": 20.5,
+      "sha256": "7d23e706ed56d5e4ae53088251240725492a3b1e7425e3cee379c0edb1044d25"
+    },
+    {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/50pair.zip",
+      "file": "50pair.zip",
+      "mb": 22.11,
+      "sha256": "57fca0c66bd1d7a09298dfb5df4ed6428251487517e9cfbce209aad99388359d"
+    },
+    {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/80pair.zip",
+      "file": "80pair.zip",
+      "mb": 21.99,
+      "sha256": "b2044939cee5ea6f12148a2f3551508de3cb77660dfc91767c44daaf9d8a9c4a"
+    },
+    {
+      "url": "https://data.dws.informatik.uni-mannheim.de/largescaleproductcorpus/data/wdc-products/val_pair.zip",
+      "file": "val_pair.zip",
+      "mb": 26.34,
+      "sha256": "15bb323e9aff4771be1baaeb048c9b6ef7459446ccbadca61cc9cb1272cb4143"
+    }
+  ],
+  "files": [
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 0,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "rows": 19015,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "large",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "rows": 6000,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "medium",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "rows": 2500,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "small",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "large",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "rows": 3500,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "medium",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "rows": 2500,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "small",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 50,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 20,
+      "unseen_pct": 100,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 0,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "rows": 19607,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "large",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "rows": 6000,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "medium",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "rows": 2500,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "small",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "large",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "rows": 3500,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "medium",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "rows": 2500,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "small",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 50,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 50,
+      "unseen_pct": 100,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 0,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "rows": 19835,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "large",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "rows": 6000,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "medium",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "rows": 2500,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 0,
+      "split": "train",
+      "dev_size": "small",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "large",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "rows": 3500,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "medium",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "rows": 2500,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 0,
+      "split": "valid",
+      "dev_size": "small",
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 50,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "rows": 4500,
+      "cols": 17,
+      "corner_case_pct": 80,
+      "unseen_pct": 100,
+      "split": "test",
+      "dev_size": null,
+      "format": "pairwise"
+    }
+  ],
+  "attribute_summary": [
+    {
+      "attribute": "cluster_id",
+      "files": 27,
+      "mean_missing_rate": 0.0,
+      "mean_len": 6.463
+    },
+    {
+      "attribute": "id",
+      "files": 27,
+      "mean_missing_rate": 0.0,
+      "mean_len": 7.863
+    },
+    {
+      "attribute": "label",
+      "files": 27,
+      "mean_missing_rate": 0.0,
+      "mean_len": 1.0
+    },
+    {
+      "attribute": "is_hard_negative",
+      "files": 27,
+      "mean_missing_rate": 0.0,
+      "mean_len": 4.4333
+    },
+    {
+      "attribute": "pair_id",
+      "files": 27,
+      "mean_missing_rate": 0.0,
+      "mean_len": 16.7037
+    },
+    {
+      "attribute": "title",
+      "files": 27,
+      "mean_missing_rate": 0.0,
+      "mean_len": 54.2556
+    },
+    {
+      "attribute": "price",
+      "files": 27,
+      "mean_missing_rate": 0.0728,
+      "mean_len": 5.5556
+    },
+    {
+      "attribute": "priceCurrency",
+      "files": 27,
+      "mean_missing_rate": 0.1003,
+      "mean_len": 3.0
+    },
+    {
+      "attribute": "description",
+      "files": 27,
+      "mean_missing_rate": 0.2467,
+      "mean_len": 516.5759
+    },
+    {
+      "attribute": "brand",
+      "files": 27,
+      "mean_missing_rate": 0.6486,
+      "mean_len": 7.4944
+    }
+  ],
+  "split_stats": [
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "split": "test",
+      "cc": 20,
+      "unseen": 0,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "split": "train",
+      "cc": 20,
+      "unseen": 0,
+      "size": "large",
+      "pairs": 19015,
+      "pos": 7963,
+      "neg": 11052,
+      "entities": 500,
+      "offers": 2763
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "split": "train",
+      "cc": 20,
+      "unseen": 0,
+      "size": "medium",
+      "pairs": 6000,
+      "pos": 1500,
+      "neg": 4500,
+      "entities": 500,
+      "offers": 1500
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "split": "train",
+      "cc": 20,
+      "unseen": 0,
+      "size": "small",
+      "pairs": 2500,
+      "pos": 500,
+      "neg": 2000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "cc": 20,
+      "unseen": 0,
+      "size": "large",
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "cc": 20,
+      "unseen": 0,
+      "size": "medium",
+      "pairs": 3500,
+      "pos": 500,
+      "neg": 3000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "cc": 20,
+      "unseen": 0,
+      "size": "small",
+      "pairs": 2500,
+      "pos": 500,
+      "neg": 2000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "split": "test",
+      "cc": 20,
+      "unseen": 50,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "split": "test",
+      "cc": 20,
+      "unseen": 100,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "split": "test",
+      "cc": 50,
+      "unseen": 0,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "split": "train",
+      "cc": 50,
+      "unseen": 0,
+      "size": "large",
+      "pairs": 19607,
+      "pos": 8339,
+      "neg": 11268,
+      "entities": 500,
+      "offers": 2817
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "split": "train",
+      "cc": 50,
+      "unseen": 0,
+      "size": "medium",
+      "pairs": 6000,
+      "pos": 1500,
+      "neg": 4500,
+      "entities": 500,
+      "offers": 1500
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "split": "train",
+      "cc": 50,
+      "unseen": 0,
+      "size": "small",
+      "pairs": 2500,
+      "pos": 500,
+      "neg": 2000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "cc": 50,
+      "unseen": 0,
+      "size": "large",
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "cc": 50,
+      "unseen": 0,
+      "size": "medium",
+      "pairs": 3500,
+      "pos": 500,
+      "neg": 3000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "cc": 50,
+      "unseen": 0,
+      "size": "small",
+      "pairs": 2500,
+      "pos": 500,
+      "neg": 2000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "split": "test",
+      "cc": 50,
+      "unseen": 50,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "split": "test",
+      "cc": 50,
+      "unseen": 100,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "split": "test",
+      "cc": 80,
+      "unseen": 0,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "split": "train",
+      "cc": 80,
+      "unseen": 0,
+      "size": "large",
+      "pairs": 19835,
+      "pos": 8471,
+      "neg": 11364,
+      "entities": 500,
+      "offers": 2841
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "split": "train",
+      "cc": 80,
+      "unseen": 0,
+      "size": "medium",
+      "pairs": 6000,
+      "pos": 1500,
+      "neg": 4500,
+      "entities": 500,
+      "offers": 1500
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "split": "train",
+      "cc": 80,
+      "unseen": 0,
+      "size": "small",
+      "pairs": 2500,
+      "pos": 500,
+      "neg": 2000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "cc": 80,
+      "unseen": 0,
+      "size": "large",
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "cc": 80,
+      "unseen": 0,
+      "size": "medium",
+      "pairs": 3500,
+      "pos": 500,
+      "neg": 3000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "cc": 80,
+      "unseen": 0,
+      "size": "small",
+      "pairs": 2500,
+      "pos": 500,
+      "neg": 2000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "split": "test",
+      "cc": 80,
+      "unseen": 50,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "split": "test",
+      "cc": 80,
+      "unseen": 100,
+      "size": null,
+      "pairs": 4500,
+      "pos": 500,
+      "neg": 4000,
+      "entities": 500,
+      "offers": 1000
+    }
+  ],
+  "leakage": [
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.269
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.155
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.097
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.105
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.105
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.105
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.274
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.162
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.11
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.106
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.106
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.106
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "unseen_pct": 0,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 1.0,
+      "offer_overlap_frac_of_test": 0.004
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.272
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.159
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.11
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.103
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.103
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "unseen_pct": 50,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 0.5,
+      "offer_overlap_frac_of_test": 0.103
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    },
+    {
+      "test_file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "unseen_pct": 100,
+      "dev_file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "entity_overlap_frac_of_test": 0.0,
+      "offer_overlap_frac_of_test": 0.0
+    }
+  ],
+  "source_columns": [],
+  "cross_source_eval_feasible": false,
+  "hardness": [
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.4792,
+      "neg_mean_sim": 0.1779,
+      "neg_frac_sim_gt_0.7": 0.01,
+      "pos_frac_sim_lt_0.4": 0.366
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.486,
+      "neg_mean_sim": 0.2321,
+      "neg_frac_sim_gt_0.7": 0.0418,
+      "pos_frac_sim_lt_0.4": 0.3644
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.5101,
+      "neg_mean_sim": 0.1971,
+      "neg_frac_sim_gt_0.7": 0.0289,
+      "pos_frac_sim_lt_0.4": 0.3293
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.5005,
+      "neg_mean_sim": 0.1573,
+      "neg_frac_sim_gt_0.7": 0.023,
+      "pos_frac_sim_lt_0.4": 0.346
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4982,
+      "neg_mean_sim": 0.1845,
+      "neg_frac_sim_gt_0.7": 0.0158,
+      "pos_frac_sim_lt_0.4": 0.34
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4982,
+      "neg_mean_sim": 0.1862,
+      "neg_frac_sim_gt_0.7": 0.02,
+      "pos_frac_sim_lt_0.4": 0.34
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4982,
+      "neg_mean_sim": 0.1641,
+      "neg_frac_sim_gt_0.7": 0.028,
+      "pos_frac_sim_lt_0.4": 0.34
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.5126,
+      "neg_mean_sim": 0.1795,
+      "neg_frac_sim_gt_0.7": 0.0195,
+      "pos_frac_sim_lt_0.4": 0.314
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.5429,
+      "neg_mean_sim": 0.2139,
+      "neg_frac_sim_gt_0.7": 0.0325,
+      "pos_frac_sim_lt_0.4": 0.274
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.4493,
+      "neg_mean_sim": 0.188,
+      "neg_frac_sim_gt_0.7": 0.0152,
+      "pos_frac_sim_lt_0.4": 0.426
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.5071,
+      "neg_mean_sim": 0.2455,
+      "neg_frac_sim_gt_0.7": 0.0487,
+      "pos_frac_sim_lt_0.4": 0.3246
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.5205,
+      "neg_mean_sim": 0.2112,
+      "neg_frac_sim_gt_0.7": 0.0364,
+      "pos_frac_sim_lt_0.4": 0.312
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.4972,
+      "neg_mean_sim": 0.1614,
+      "neg_frac_sim_gt_0.7": 0.031,
+      "pos_frac_sim_lt_0.4": 0.372
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4673,
+      "neg_mean_sim": 0.1841,
+      "neg_frac_sim_gt_0.7": 0.013,
+      "pos_frac_sim_lt_0.4": 0.388
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4673,
+      "neg_mean_sim": 0.1829,
+      "neg_frac_sim_gt_0.7": 0.0173,
+      "pos_frac_sim_lt_0.4": 0.388
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4673,
+      "neg_mean_sim": 0.1634,
+      "neg_frac_sim_gt_0.7": 0.0225,
+      "pos_frac_sim_lt_0.4": 0.388
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.5223,
+      "neg_mean_sim": 0.2116,
+      "neg_frac_sim_gt_0.7": 0.0305,
+      "pos_frac_sim_lt_0.4": 0.298
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.5283,
+      "neg_mean_sim": 0.2251,
+      "neg_frac_sim_gt_0.7": 0.0442,
+      "pos_frac_sim_lt_0.4": 0.284
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.4114,
+      "neg_mean_sim": 0.2089,
+      "neg_frac_sim_gt_0.7": 0.0257,
+      "pos_frac_sim_lt_0.4": 0.504
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.5314,
+      "neg_mean_sim": 0.2811,
+      "neg_frac_sim_gt_0.7": 0.0676,
+      "pos_frac_sim_lt_0.4": 0.2726
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.5437,
+      "neg_mean_sim": 0.2457,
+      "neg_frac_sim_gt_0.7": 0.0551,
+      "pos_frac_sim_lt_0.4": 0.2607
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "split": "train",
+      "pos_mean_sim": 0.4998,
+      "neg_mean_sim": 0.1918,
+      "neg_frac_sim_gt_0.7": 0.048,
+      "pos_frac_sim_lt_0.4": 0.322
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4321,
+      "neg_mean_sim": 0.224,
+      "neg_frac_sim_gt_0.7": 0.0253,
+      "pos_frac_sim_lt_0.4": 0.472
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4321,
+      "neg_mean_sim": 0.2195,
+      "neg_frac_sim_gt_0.7": 0.034,
+      "pos_frac_sim_lt_0.4": 0.472
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "pos_mean_sim": 0.4321,
+      "neg_mean_sim": 0.1897,
+      "neg_frac_sim_gt_0.7": 0.0395,
+      "pos_frac_sim_lt_0.4": 0.472
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.5036,
+      "neg_mean_sim": 0.2229,
+      "neg_frac_sim_gt_0.7": 0.0462,
+      "pos_frac_sim_lt_0.4": 0.316
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "split": "test",
+      "pos_mean_sim": 0.497,
+      "neg_mean_sim": 0.2395,
+      "neg_frac_sim_gt_0.7": 0.0558,
+      "pos_frac_sim_lt_0.4": 0.348
+    }
+  ],
+  "attribute_coverage": [
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.2073,
+      "size_present": 0.1003,
+      "model_present": 0.7074,
+      "color_present": 0.2161,
+      "brand_field_present": 0.3379
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "split": "train",
+      "capacity_present": 0.2409,
+      "size_present": 0.0916,
+      "model_present": 0.7352,
+      "color_present": 0.199,
+      "brand_field_present": 0.352
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "split": "train",
+      "capacity_present": 0.2003,
+      "size_present": 0.0941,
+      "model_present": 0.7254,
+      "color_present": 0.2113,
+      "brand_field_present": 0.3574
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "split": "train",
+      "capacity_present": 0.1948,
+      "size_present": 0.0894,
+      "model_present": 0.7326,
+      "color_present": 0.2106,
+      "brand_field_present": 0.3734
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "capacity_present": 0.2016,
+      "size_present": 0.0912,
+      "model_present": 0.7128,
+      "color_present": 0.2178,
+      "brand_field_present": 0.3531
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "capacity_present": 0.2016,
+      "size_present": 0.0901,
+      "model_present": 0.72,
+      "color_present": 0.2123,
+      "brand_field_present": 0.3529
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "capacity_present": 0.2012,
+      "size_present": 0.0934,
+      "model_present": 0.7168,
+      "color_present": 0.2106,
+      "brand_field_present": 0.3622
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.1738,
+      "size_present": 0.1162,
+      "model_present": 0.7112,
+      "color_present": 0.2184,
+      "brand_field_present": 0.3348
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.1153,
+      "size_present": 0.1289,
+      "model_present": 0.7124,
+      "color_present": 0.2634,
+      "brand_field_present": 0.3331
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.2238,
+      "size_present": 0.1246,
+      "model_present": 0.7068,
+      "color_present": 0.2066,
+      "brand_field_present": 0.3604
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "split": "train",
+      "capacity_present": 0.2638,
+      "size_present": 0.1242,
+      "model_present": 0.7354,
+      "color_present": 0.1867,
+      "brand_field_present": 0.365
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "split": "train",
+      "capacity_present": 0.2122,
+      "size_present": 0.1259,
+      "model_present": 0.7181,
+      "color_present": 0.2094,
+      "brand_field_present": 0.3685
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "split": "train",
+      "capacity_present": 0.2132,
+      "size_present": 0.1272,
+      "model_present": 0.7252,
+      "color_present": 0.2056,
+      "brand_field_present": 0.3736
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "capacity_present": 0.2293,
+      "size_present": 0.1132,
+      "model_present": 0.6986,
+      "color_present": 0.2087,
+      "brand_field_present": 0.3583
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "capacity_present": 0.2229,
+      "size_present": 0.1113,
+      "model_present": 0.6991,
+      "color_present": 0.2087,
+      "brand_field_present": 0.361
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "capacity_present": 0.2252,
+      "size_present": 0.1186,
+      "model_present": 0.7162,
+      "color_present": 0.2042,
+      "brand_field_present": 0.352
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.1873,
+      "size_present": 0.1146,
+      "model_present": 0.6804,
+      "color_present": 0.2311,
+      "brand_field_present": 0.3631
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.1293,
+      "size_present": 0.1216,
+      "model_present": 0.6779,
+      "color_present": 0.2574,
+      "brand_field_present": 0.3156
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.2594,
+      "size_present": 0.1339,
+      "model_present": 0.6886,
+      "color_present": 0.2056,
+      "brand_field_present": 0.3543
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "split": "train",
+      "capacity_present": 0.3012,
+      "size_present": 0.1165,
+      "model_present": 0.7011,
+      "color_present": 0.1733,
+      "brand_field_present": 0.3549
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "split": "train",
+      "capacity_present": 0.2606,
+      "size_present": 0.122,
+      "model_present": 0.6805,
+      "color_present": 0.2013,
+      "brand_field_present": 0.3463
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "split": "train",
+      "capacity_present": 0.2654,
+      "size_present": 0.127,
+      "model_present": 0.6928,
+      "color_present": 0.1938,
+      "brand_field_present": 0.364
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "capacity_present": 0.257,
+      "size_present": 0.1259,
+      "model_present": 0.6601,
+      "color_present": 0.1907,
+      "brand_field_present": 0.353
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "capacity_present": 0.2534,
+      "size_present": 0.1229,
+      "model_present": 0.6583,
+      "color_present": 0.1883,
+      "brand_field_present": 0.3501
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "capacity_present": 0.254,
+      "size_present": 0.1266,
+      "model_present": 0.6694,
+      "color_present": 0.1956,
+      "brand_field_present": 0.3582
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.1971,
+      "size_present": 0.106,
+      "model_present": 0.6559,
+      "color_present": 0.222,
+      "brand_field_present": 0.3094
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "split": "test",
+      "capacity_present": 0.1464,
+      "size_present": 0.1297,
+      "model_present": 0.631,
+      "color_present": 0.2628,
+      "brand_field_present": 0.3222
+    }
+  ],
+  "attribute_conflict": [
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.0927,
+      "capacity_conflict_frac_of_pos": 0.05,
+      "size_conflict_frac_of_neg": 0.0302,
+      "size_conflict_frac_of_pos": 0.016,
+      "model_conflict_frac_of_neg": 0.532,
+      "model_conflict_frac_of_pos": 0.434,
+      "color_conflict_frac_of_neg": 0.032,
+      "color_conflict_frac_of_pos": 0.01,
+      "any_conflict_frac_of_neg": 0.5958,
+      "any_conflict_frac_of_pos": 0.468,
+      "any_conflict_frac_of_hard_neg": 0.6
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_large.json.gz",
+      "split": "train",
+      "n_neg": 11052,
+      "capacity_conflict_frac_of_neg": 0.1093,
+      "capacity_conflict_frac_of_pos": 0.0664,
+      "size_conflict_frac_of_neg": 0.0302,
+      "size_conflict_frac_of_pos": 0.0098,
+      "model_conflict_frac_of_neg": 0.5592,
+      "model_conflict_frac_of_pos": 0.4919,
+      "color_conflict_frac_of_neg": 0.0316,
+      "color_conflict_frac_of_pos": 0.0055,
+      "any_conflict_frac_of_neg": 0.6355,
+      "any_conflict_frac_of_pos": 0.5238,
+      "any_conflict_frac_of_hard_neg": 0.5216
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_medium.json.gz",
+      "split": "train",
+      "n_neg": 4500,
+      "capacity_conflict_frac_of_neg": 0.0878,
+      "capacity_conflict_frac_of_pos": 0.0573,
+      "size_conflict_frac_of_neg": 0.0284,
+      "size_conflict_frac_of_pos": 0.01,
+      "model_conflict_frac_of_neg": 0.5556,
+      "model_conflict_frac_of_pos": 0.4473,
+      "color_conflict_frac_of_neg": 0.0344,
+      "color_conflict_frac_of_pos": 0.0067,
+      "any_conflict_frac_of_neg": 0.6171,
+      "any_conflict_frac_of_pos": 0.4733,
+      "any_conflict_frac_of_hard_neg": 0.4769
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_train_small.json.gz",
+      "split": "train",
+      "n_neg": 2000,
+      "capacity_conflict_frac_of_neg": 0.069,
+      "capacity_conflict_frac_of_pos": 0.06,
+      "size_conflict_frac_of_neg": 0.027,
+      "size_conflict_frac_of_pos": 0.014,
+      "model_conflict_frac_of_neg": 0.5575,
+      "model_conflict_frac_of_pos": 0.45,
+      "color_conflict_frac_of_neg": 0.0295,
+      "color_conflict_frac_of_pos": 0.012,
+      "any_conflict_frac_of_neg": 0.6045,
+      "any_conflict_frac_of_pos": 0.484,
+      "any_conflict_frac_of_hard_neg": 0.4565
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.0943,
+      "capacity_conflict_frac_of_pos": 0.056,
+      "size_conflict_frac_of_neg": 0.0265,
+      "size_conflict_frac_of_pos": 0.01,
+      "model_conflict_frac_of_neg": 0.5437,
+      "model_conflict_frac_of_pos": 0.436,
+      "color_conflict_frac_of_neg": 0.0343,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.6195,
+      "any_conflict_frac_of_pos": 0.476,
+      "any_conflict_frac_of_hard_neg": 0.4444
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "n_neg": 3000,
+      "capacity_conflict_frac_of_neg": 0.088,
+      "capacity_conflict_frac_of_pos": 0.056,
+      "size_conflict_frac_of_neg": 0.025,
+      "size_conflict_frac_of_pos": 0.01,
+      "model_conflict_frac_of_neg": 0.5453,
+      "model_conflict_frac_of_pos": 0.436,
+      "color_conflict_frac_of_neg": 0.03,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.6143,
+      "any_conflict_frac_of_pos": 0.476,
+      "any_conflict_frac_of_hard_neg": 0.45
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "n_neg": 2000,
+      "capacity_conflict_frac_of_neg": 0.076,
+      "capacity_conflict_frac_of_pos": 0.056,
+      "size_conflict_frac_of_neg": 0.0265,
+      "size_conflict_frac_of_pos": 0.01,
+      "model_conflict_frac_of_neg": 0.541,
+      "model_conflict_frac_of_pos": 0.436,
+      "color_conflict_frac_of_neg": 0.0315,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.603,
+      "any_conflict_frac_of_pos": 0.476,
+      "any_conflict_frac_of_hard_neg": 0.4643
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd050un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.068,
+      "capacity_conflict_frac_of_pos": 0.04,
+      "size_conflict_frac_of_neg": 0.034,
+      "size_conflict_frac_of_pos": 0.01,
+      "model_conflict_frac_of_neg": 0.5295,
+      "model_conflict_frac_of_pos": 0.416,
+      "color_conflict_frac_of_neg": 0.0408,
+      "color_conflict_frac_of_pos": 0.012,
+      "any_conflict_frac_of_neg": 0.5907,
+      "any_conflict_frac_of_pos": 0.45,
+      "any_conflict_frac_of_hard_neg": 0.6795
+    },
+    {
+      "file": "extracted/20pair/wdcproducts20cc80rnd100un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.042,
+      "capacity_conflict_frac_of_pos": 0.032,
+      "size_conflict_frac_of_neg": 0.0393,
+      "size_conflict_frac_of_pos": 0.008,
+      "model_conflict_frac_of_neg": 0.5433,
+      "model_conflict_frac_of_pos": 0.38,
+      "color_conflict_frac_of_neg": 0.0515,
+      "color_conflict_frac_of_pos": 0.016,
+      "any_conflict_frac_of_neg": 0.6012,
+      "any_conflict_frac_of_pos": 0.408,
+      "any_conflict_frac_of_hard_neg": 0.5231
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.1098,
+      "capacity_conflict_frac_of_pos": 0.076,
+      "size_conflict_frac_of_neg": 0.0445,
+      "size_conflict_frac_of_pos": 0.014,
+      "model_conflict_frac_of_neg": 0.5343,
+      "model_conflict_frac_of_pos": 0.45,
+      "color_conflict_frac_of_neg": 0.0272,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.6132,
+      "any_conflict_frac_of_pos": 0.502,
+      "any_conflict_frac_of_hard_neg": 0.4754
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_large.json.gz",
+      "split": "train",
+      "n_neg": 11268,
+      "capacity_conflict_frac_of_neg": 0.1313,
+      "capacity_conflict_frac_of_pos": 0.0753,
+      "size_conflict_frac_of_neg": 0.0471,
+      "size_conflict_frac_of_pos": 0.0132,
+      "model_conflict_frac_of_neg": 0.56,
+      "model_conflict_frac_of_pos": 0.4749,
+      "color_conflict_frac_of_neg": 0.0242,
+      "color_conflict_frac_of_pos": 0.0068,
+      "any_conflict_frac_of_neg": 0.6558,
+      "any_conflict_frac_of_pos": 0.5129,
+      "any_conflict_frac_of_hard_neg": 0.5155
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_medium.json.gz",
+      "split": "train",
+      "n_neg": 4500,
+      "capacity_conflict_frac_of_neg": 0.1002,
+      "capacity_conflict_frac_of_pos": 0.0647,
+      "size_conflict_frac_of_neg": 0.0393,
+      "size_conflict_frac_of_pos": 0.0113,
+      "model_conflict_frac_of_neg": 0.5396,
+      "model_conflict_frac_of_pos": 0.4207,
+      "color_conflict_frac_of_neg": 0.0318,
+      "color_conflict_frac_of_pos": 0.0087,
+      "any_conflict_frac_of_neg": 0.6207,
+      "any_conflict_frac_of_pos": 0.454,
+      "any_conflict_frac_of_hard_neg": 0.4451
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_train_small.json.gz",
+      "split": "train",
+      "n_neg": 2000,
+      "capacity_conflict_frac_of_neg": 0.0805,
+      "capacity_conflict_frac_of_pos": 0.068,
+      "size_conflict_frac_of_neg": 0.036,
+      "size_conflict_frac_of_pos": 0.012,
+      "model_conflict_frac_of_neg": 0.549,
+      "model_conflict_frac_of_pos": 0.428,
+      "color_conflict_frac_of_neg": 0.0255,
+      "color_conflict_frac_of_pos": 0.004,
+      "any_conflict_frac_of_neg": 0.611,
+      "any_conflict_frac_of_pos": 0.456,
+      "any_conflict_frac_of_hard_neg": 0.4516
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.1082,
+      "capacity_conflict_frac_of_pos": 0.062,
+      "size_conflict_frac_of_neg": 0.0435,
+      "size_conflict_frac_of_pos": 0.006,
+      "model_conflict_frac_of_neg": 0.5235,
+      "model_conflict_frac_of_pos": 0.426,
+      "color_conflict_frac_of_neg": 0.0265,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.605,
+      "any_conflict_frac_of_pos": 0.472,
+      "any_conflict_frac_of_hard_neg": 0.4808
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "n_neg": 3000,
+      "capacity_conflict_frac_of_neg": 0.103,
+      "capacity_conflict_frac_of_pos": 0.062,
+      "size_conflict_frac_of_neg": 0.0377,
+      "size_conflict_frac_of_pos": 0.006,
+      "model_conflict_frac_of_neg": 0.5237,
+      "model_conflict_frac_of_pos": 0.426,
+      "color_conflict_frac_of_neg": 0.031,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.6027,
+      "any_conflict_frac_of_pos": 0.472,
+      "any_conflict_frac_of_hard_neg": 0.4808
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "n_neg": 2000,
+      "capacity_conflict_frac_of_neg": 0.0895,
+      "capacity_conflict_frac_of_pos": 0.062,
+      "size_conflict_frac_of_neg": 0.035,
+      "size_conflict_frac_of_pos": 0.006,
+      "model_conflict_frac_of_neg": 0.5485,
+      "model_conflict_frac_of_pos": 0.426,
+      "color_conflict_frac_of_neg": 0.0225,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.613,
+      "any_conflict_frac_of_pos": 0.472,
+      "any_conflict_frac_of_hard_neg": 0.5111
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd050un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.0887,
+      "capacity_conflict_frac_of_pos": 0.042,
+      "size_conflict_frac_of_neg": 0.0357,
+      "size_conflict_frac_of_pos": 0.012,
+      "model_conflict_frac_of_neg": 0.4935,
+      "model_conflict_frac_of_pos": 0.378,
+      "color_conflict_frac_of_neg": 0.0508,
+      "color_conflict_frac_of_pos": 0.016,
+      "any_conflict_frac_of_neg": 0.5917,
+      "any_conflict_frac_of_pos": 0.418,
+      "any_conflict_frac_of_hard_neg": 0.3934
+    },
+    {
+      "file": "extracted/50pair/wdcproducts50cc50rnd100un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.0462,
+      "capacity_conflict_frac_of_pos": 0.03,
+      "size_conflict_frac_of_neg": 0.0382,
+      "size_conflict_frac_of_pos": 0.01,
+      "model_conflict_frac_of_neg": 0.489,
+      "model_conflict_frac_of_pos": 0.374,
+      "color_conflict_frac_of_neg": 0.0617,
+      "color_conflict_frac_of_pos": 0.03,
+      "any_conflict_frac_of_neg": 0.5613,
+      "any_conflict_frac_of_pos": 0.416,
+      "any_conflict_frac_of_hard_neg": 0.5141
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.1255,
+      "capacity_conflict_frac_of_pos": 0.066,
+      "size_conflict_frac_of_neg": 0.0508,
+      "size_conflict_frac_of_pos": 0.018,
+      "model_conflict_frac_of_neg": 0.4998,
+      "model_conflict_frac_of_pos": 0.458,
+      "color_conflict_frac_of_neg": 0.0377,
+      "color_conflict_frac_of_pos": 0.006,
+      "any_conflict_frac_of_neg": 0.603,
+      "any_conflict_frac_of_pos": 0.498,
+      "any_conflict_frac_of_hard_neg": 0.4369
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_large.json.gz",
+      "split": "train",
+      "n_neg": 11364,
+      "capacity_conflict_frac_of_neg": 0.1467,
+      "capacity_conflict_frac_of_pos": 0.0746,
+      "size_conflict_frac_of_neg": 0.0484,
+      "size_conflict_frac_of_pos": 0.012,
+      "model_conflict_frac_of_neg": 0.5084,
+      "model_conflict_frac_of_pos": 0.439,
+      "color_conflict_frac_of_neg": 0.0304,
+      "color_conflict_frac_of_pos": 0.0063,
+      "any_conflict_frac_of_neg": 0.6235,
+      "any_conflict_frac_of_pos": 0.4793,
+      "any_conflict_frac_of_hard_neg": 0.4844
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_medium.json.gz",
+      "split": "train",
+      "n_neg": 4500,
+      "capacity_conflict_frac_of_neg": 0.118,
+      "capacity_conflict_frac_of_pos": 0.068,
+      "size_conflict_frac_of_neg": 0.0447,
+      "size_conflict_frac_of_pos": 0.008,
+      "model_conflict_frac_of_neg": 0.4864,
+      "model_conflict_frac_of_pos": 0.3993,
+      "color_conflict_frac_of_neg": 0.0329,
+      "color_conflict_frac_of_pos": 0.0093,
+      "any_conflict_frac_of_neg": 0.586,
+      "any_conflict_frac_of_pos": 0.438,
+      "any_conflict_frac_of_hard_neg": 0.4153
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_train_small.json.gz",
+      "split": "train",
+      "n_neg": 2000,
+      "capacity_conflict_frac_of_neg": 0.106,
+      "capacity_conflict_frac_of_pos": 0.086,
+      "size_conflict_frac_of_neg": 0.041,
+      "size_conflict_frac_of_pos": 0.01,
+      "model_conflict_frac_of_neg": 0.5035,
+      "model_conflict_frac_of_pos": 0.426,
+      "color_conflict_frac_of_neg": 0.032,
+      "color_conflict_frac_of_pos": 0.008,
+      "any_conflict_frac_of_neg": 0.591,
+      "any_conflict_frac_of_pos": 0.466,
+      "any_conflict_frac_of_hard_neg": 0.4479
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_large.json.gz",
+      "split": "valid",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.1315,
+      "capacity_conflict_frac_of_pos": 0.072,
+      "size_conflict_frac_of_neg": 0.0488,
+      "size_conflict_frac_of_pos": 0.008,
+      "model_conflict_frac_of_neg": 0.4798,
+      "model_conflict_frac_of_pos": 0.41,
+      "color_conflict_frac_of_neg": 0.0338,
+      "color_conflict_frac_of_pos": 0.004,
+      "any_conflict_frac_of_neg": 0.581,
+      "any_conflict_frac_of_pos": 0.438,
+      "any_conflict_frac_of_hard_neg": 0.4158
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_medium.json.gz",
+      "split": "valid",
+      "n_neg": 3000,
+      "capacity_conflict_frac_of_neg": 0.1253,
+      "capacity_conflict_frac_of_pos": 0.072,
+      "size_conflict_frac_of_neg": 0.046,
+      "size_conflict_frac_of_pos": 0.008,
+      "model_conflict_frac_of_neg": 0.4667,
+      "model_conflict_frac_of_pos": 0.41,
+      "color_conflict_frac_of_neg": 0.0323,
+      "color_conflict_frac_of_pos": 0.004,
+      "any_conflict_frac_of_neg": 0.569,
+      "any_conflict_frac_of_pos": 0.438,
+      "any_conflict_frac_of_hard_neg": 0.4216
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd000un_valid_small.json.gz",
+      "split": "valid",
+      "n_neg": 2000,
+      "capacity_conflict_frac_of_neg": 0.103,
+      "capacity_conflict_frac_of_pos": 0.072,
+      "size_conflict_frac_of_neg": 0.039,
+      "size_conflict_frac_of_pos": 0.008,
+      "model_conflict_frac_of_neg": 0.4795,
+      "model_conflict_frac_of_pos": 0.41,
+      "color_conflict_frac_of_neg": 0.0315,
+      "color_conflict_frac_of_pos": 0.004,
+      "any_conflict_frac_of_neg": 0.565,
+      "any_conflict_frac_of_pos": 0.438,
+      "any_conflict_frac_of_hard_neg": 0.4684
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd050un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.0932,
+      "capacity_conflict_frac_of_pos": 0.056,
+      "size_conflict_frac_of_neg": 0.0328,
+      "size_conflict_frac_of_pos": 0.012,
+      "model_conflict_frac_of_neg": 0.4595,
+      "model_conflict_frac_of_pos": 0.374,
+      "color_conflict_frac_of_neg": 0.0508,
+      "color_conflict_frac_of_pos": 0.024,
+      "any_conflict_frac_of_neg": 0.5535,
+      "any_conflict_frac_of_pos": 0.422,
+      "any_conflict_frac_of_hard_neg": 0.5081
+    },
+    {
+      "file": "extracted/80pair/wdcproducts80cc20rnd100un_gs.json.gz",
+      "split": "test",
+      "n_neg": 4000,
+      "capacity_conflict_frac_of_neg": 0.0655,
+      "capacity_conflict_frac_of_pos": 0.042,
+      "size_conflict_frac_of_neg": 0.0387,
+      "size_conflict_frac_of_pos": 0.006,
+      "model_conflict_frac_of_neg": 0.4382,
+      "model_conflict_frac_of_pos": 0.332,
+      "color_conflict_frac_of_neg": 0.0698,
+      "color_conflict_frac_of_pos": 0.034,
+      "any_conflict_frac_of_neg": 0.5302,
+      "any_conflict_frac_of_pos": 0.378,
+      "any_conflict_frac_of_hard_neg": 0.574
+    }
+  ],
+  "license_notes": "TODO: record the license / terms of use as stated on the official page, with the date checked.",
+  "smoke_test": false,
+  "seed": 42
+}
